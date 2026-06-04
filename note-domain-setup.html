@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="万有社区笔记：域名搭建步骤，从购买域名、选择托管、配置 DNS、开启 HTTPS 到网站上线检查。" />
+    <title>域名搭建步骤 | 万有社区笔记</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="forum-page note-page">
+    <header class="site-header is-light" data-header>
+      <a class="brand" href="index.html#top" aria-label="返回万有首页">
+        <span class="brand-mark">万有</span>
+        <span class="brand-word">WANYOU</span>
+      </a>
+      <nav class="site-nav" aria-label="笔记导航">
+        <a href="forum.html" data-zh="社区" data-en="Community">社区</a>
+        <a href="events.html" data-zh="活动" data-en="Events">活动</a>
+        <a href="advisory.html" data-zh="咨询" data-en="Advisory">咨询</a>
+      </nav>
+    </header>
+
+    <main class="guide-shell">
+      <section class="guide-hero">
+        <p class="forum-label">万有社区笔记 05</p>
+        <h1>域名搭建步骤：从购买域名到网站上线</h1>
+        <p>域名搭建并不神秘。你只要理解四个概念：域名是门牌号，服务器或托管平台是房子，DNS 是导航系统，HTTPS 是安全锁。</p>
+      </section>
+
+      <nav class="note-nav" aria-label="笔记导航">
+        <a href="note-solo-company.html">上一篇：一人公司</a>
+        <a href="forum.html">返回社区</a>
+      </nav>
+
+      <article class="note-article">
+        <section class="note-section">
+          <h2>一、先理解四个概念</h2>
+          <table class="note-table">
+            <tr><th>概念</th><th>比喻</th><th>作用</th></tr>
+            <tr><td>域名</td><td>门牌号</td><td>用户输入和记住的网站地址，例如 example.com。</td></tr>
+            <tr><td>服务器/托管平台</td><td>房子</td><td>存放网页、图片、代码和后台服务。</td></tr>
+            <tr><td>DNS</td><td>导航系统</td><td>告诉浏览器这个域名应该去哪里找网站。</td></tr>
+            <tr><td>HTTPS</td><td>安全锁</td><td>加密访问过程，让网站显示安全标识。</td></tr>
+          </table>
+          <div class="note-callout">常见误区：买了域名不等于有网站。域名只是地址，网站内容还要放在托管平台或服务器上。</div>
+        </section>
+
+        <section class="note-section">
+          <h2>二、完整流程</h2>
+          <div class="note-flow">
+            <svg viewBox="0 0 760 220" role="img" aria-label="域名搭建完整流程">
+              <rect width="760" height="220" rx="16" fill="#fbfaf7"/>
+              <g font-size="14" font-weight="800" text-anchor="middle">
+                <rect x="30" y="84" width="100" height="48" rx="8" fill="#111315"/><text x="80" y="114" fill="#fff">购买域名</text>
+                <rect x="156" y="84" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="206" y="114">选择建站</text>
+                <rect x="282" y="84" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="332" y="114">部署网站</text>
+                <rect x="408" y="84" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="458" y="114">配置 DNS</text>
+                <rect x="534" y="84" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="584" y="114">HTTPS</text>
+                <rect x="660" y="84" width="70" height="48" rx="8" fill="#eef5f8" stroke="#bfd4dd"/><text x="695" y="114">上线</text>
+              </g>
+              <path d="M130 108 H154 M256 108 H280 M382 108 H406 M508 108 H532 M634 108 H658" stroke="#426d85" stroke-width="3"/>
+              <text x="380" y="166" text-anchor="middle" font-size="18" font-weight="900" fill="#111315">地址买好 → 网站放好 → 解析指对 → 安全访问 → 检查上线</text>
+            </svg>
+          </div>
+          <ol>
+            <li>购买域名，优先选择短、好记、适合品牌的名字。</li>
+            <li>选择网站承载方式：建站平台、静态托管或云服务器。</li>
+            <li>部署网站内容，例如上传代码、连接 GitHub 或使用建站平台发布。</li>
+            <li>配置 DNS，让域名指向托管平台或服务器。</li>
+            <li>开启 HTTPS，并检查访问是否正常。</li>
+          </ol>
+        </section>
+
+        <section class="note-section">
+          <h2>三、三种建站方式怎么选？</h2>
+          <table class="note-table">
+            <tr><th>方式</th><th>适合谁</th><th>优点</th><th>注意点</th></tr>
+            <tr><td>建站平台</td><td>不懂代码的新手、店铺、官网</td><td>上手快，通常自动处理 HTTPS</td><td>自由度有限，长期费用可能较高</td></tr>
+            <tr><td>静态托管</td><td>个人官网、博客、落地页、文档站</td><td>速度快、成本低、部署简单</td><td>复杂后台需要额外服务</td></tr>
+            <tr><td>云服务器</td><td>复杂系统、后台应用、自定义部署</td><td>自由度高</td><td>需要懂安全、运维、备份和证书</td></tr>
+          </table>
+          <p>新手如果只是做官网、作品集、课程介绍页，优先考虑 Vercel、Netlify、Cloudflare Pages 这类静态托管平台，不必一开始就买云服务器。</p>
+        </section>
+
+        <section class="note-section">
+          <h2>四、DNS 记录怎么理解？</h2>
+          <table class="note-table">
+            <tr><th>记录类型</th><th>用途</th><th>例子</th></tr>
+            <tr><td>A</td><td>把域名指向 IPv4 地址。</td><td>example.com -> 123.123.123.123</td></tr>
+            <tr><td>AAAA</td><td>把域名指向 IPv6 地址。</td><td>example.com -> 2400:xxxx::1</td></tr>
+            <tr><td>CNAME</td><td>把一个域名指向另一个域名。</td><td>www.example.com -> yoursite.vercel.app</td></tr>
+            <tr><td>MX</td><td>配置企业邮箱收信。</td><td>让 name@example.com 能收邮件。</td></tr>
+            <tr><td>TXT</td><td>验证域名所有权，或配置邮件安全。</td><td>平台验证、SPF、DKIM、DMARC。</td></tr>
+          </table>
+          <p>最常见的新手配置是：根域名使用平台要求的 A 记录，www 子域名使用 CNAME 记录。不同平台会给你具体值，照着填即可。</p>
+        </section>
+
+        <section class="note-section">
+          <h2>五、上线检查清单</h2>
+          <ul>
+            <li>example.com 可以打开。</li>
+            <li>www.example.com 可以打开。</li>
+            <li>HTTP 会自动跳转到 HTTPS。</li>
+            <li>手机端排版正常，按钮和文字没有重叠。</li>
+            <li>图片、表单、跳转链接和联系方式正常。</li>
+            <li>如果使用企业邮箱，MX 和 TXT 记录已配置。</li>
+          </ul>
+          <h3>常见问题</h3>
+          <p><strong>刚配置完为什么打不开？</strong> DNS 生效需要时间，可能几分钟，也可能数小时。</p>
+          <p><strong>一定要买服务器吗？</strong> 不一定。静态官网、博客、落地页通常不需要自己买服务器。</p>
+          <p><strong>一个域名能做多个页面吗？</strong> 可以，用子域名或路径区分，例如 blog.example.com、app.example.com、example.com/course。</p>
+          <p class="guide-links">
+            <a href="https://vercel.com/docs/domains/working-with-domains/add-a-domain">Vercel 域名文档</a>
+            <a href="https://docs.netlify.com/manage/domains/get-started-with-domains/">Netlify 域名文档</a>
+            <a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/">Cloudflare DNS</a>
+            <a href="https://letsencrypt.org/getting-started/">Let’s Encrypt</a>
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 WANYOU. Initiated by Tian Haoran.</span>
+      <a href="forum.html">返回社区</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

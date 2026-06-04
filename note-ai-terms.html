@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="万有社区笔记：AI 高频词和英文术语通俗解释，帮助普通人理解 Prompt、LLM、Token、RAG、Agent 等概念。" />
+    <title>AI 高频词通俗解释 | 万有社区笔记</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="forum-page note-page">
+    <header class="site-header is-light" data-header>
+      <a class="brand" href="index.html#top" aria-label="返回万有首页">
+        <span class="brand-mark">万有</span>
+        <span class="brand-word">WANYOU</span>
+      </a>
+      <nav class="site-nav" aria-label="笔记导航">
+        <a href="forum.html" data-zh="社区" data-en="Community">社区</a>
+        <a href="events.html" data-zh="活动" data-en="Events">活动</a>
+        <a href="advisory.html" data-zh="咨询" data-en="Advisory">咨询</a>
+      </nav>
+    </header>
+
+    <main class="guide-shell">
+      <section class="guide-hero">
+        <p class="forum-label">万有社区笔记 02</p>
+        <h1>AI 高频词和英文术语通俗解释</h1>
+        <p>学习 AI 不一定从代码开始。先听懂常见词，你就能看懂工具介绍、课程宣传、产品说明，也更容易把 AI 用到自己的工作里。</p>
+      </section>
+
+      <nav class="note-nav" aria-label="笔记导航">
+        <a href="note-ai-society.html">上一篇：AI 与工业革命</a>
+        <a href="forum.html">返回社区</a>
+        <a href="note-education-prompts.html">下一篇：留学创业提示词</a>
+      </nav>
+
+      <article class="note-article">
+        <section class="note-section">
+          <h2>一、先理解最基础的几个词</h2>
+          <table class="note-table">
+            <tr><th>术语</th><th>通俗解释</th><th>例子</th></tr>
+            <tr><td>AI</td><td>人工智能，让机器完成理解、判断、生成、识别等任务。</td><td>智能客服、AI 写作、AI 绘图、语音助手。</td></tr>
+            <tr><td>AIGC</td><td>AI Generated Content，AI 生成内容。</td><td>让 AI 写文章、做海报、生成短视频脚本。</td></tr>
+            <tr><td>LLM</td><td>Large Language Model，大语言模型，擅长处理文字和语言任务。</td><td>对话、总结、翻译、写方案、改简历。</td></tr>
+            <tr><td>GPT</td><td>一种生成式语言模型类型，可以理解和生成文本。</td><td>把一段资料整理成大纲，或把想法扩写成文章。</td></tr>
+          </table>
+          <div class="note-callout">最简单的理解：AI 是大概念，LLM 是其中很重要的一类，AIGC 是 AI 生成内容的结果。</div>
+        </section>
+
+        <section class="note-section">
+          <h2>二、Prompt：你怎么问，决定 AI 怎么答</h2>
+          <p>Prompt 就是你给 AI 的任务说明。很多人觉得 AI 不好用，其实是因为问题太模糊。</p>
+          <table class="note-table">
+            <tr><th>普通提问</th><th>更好的提问</th></tr>
+            <tr>
+              <td>帮我写一篇招生文案。</td>
+              <td>请你扮演留学教育机构市场总监，为英国本科申请规划课写小红书文案。目标用户是高一高二学生家长，语气专业克制，不制造焦虑。输出 3 个标题、正文和咨询引导。</td>
+            </tr>
+          </table>
+          <div class="note-flow">
+            <svg viewBox="0 0 760 230" role="img" aria-label="Prompt组成公式">
+              <rect width="760" height="230" rx="16" fill="#fbfaf7"/>
+              <g font-size="15" font-weight="800" text-anchor="middle">
+                <rect x="42" y="88" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="92" y="118">角色</text>
+                <rect x="172" y="88" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="222" y="118">任务</text>
+                <rect x="302" y="88" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="352" y="118">背景</text>
+                <rect x="432" y="88" width="100" height="48" rx="8" fill="#fff" stroke="#e7e7e4"/><text x="482" y="118">要求</text>
+                <rect x="562" y="88" width="116" height="48" rx="8" fill="#111315"/><text x="620" y="118" fill="#fff">输出格式</text>
+              </g>
+              <path d="M142 112 H170 M272 112 H300 M402 112 H430 M532 112 H560" stroke="#426d85" stroke-width="3"/>
+              <text x="380" y="176" text-anchor="middle" font-size="18" font-weight="900" fill="#111315">好 Prompt = 角色 + 任务 + 背景 + 要求 + 格式</text>
+            </svg>
+          </div>
+        </section>
+
+        <section class="note-section">
+          <h2>三、Token、上下文和幻觉</h2>
+          <h3>Token 是什么？</h3>
+          <p>Token 是 AI 处理文字时的计算单位。你不需要精确计算它，但要知道：输入越长、输出越长，消耗就越多；模型一次能记住的内容也有限。</p>
+          <h3>上下文窗口是什么？</h3>
+          <p>上下文窗口可以理解成 AI 当前“能看见的资料范围”。窗口越大，它一次能处理的文档越多；窗口不够时，它可能忘掉前面的内容。</p>
+          <h3>幻觉是什么？</h3>
+          <p>幻觉就是 AI 一本正经地说错话，例如编造论文、引用不存在的政策、写出错误数据。越是政策、法律、医疗、金融、院校申请要求，越不能直接照抄。</p>
+          <ul>
+            <li>让 AI 先标注“哪些是推测，哪些需要核实”。</li>
+            <li>要求 AI 给出来源，但来源本身仍要人工打开确认。</li>
+            <li>对重要结论做交叉验证，不要只问一个模型一次。</li>
+          </ul>
+        </section>
+
+        <section class="note-section">
+          <h2>四、RAG、Agent、微调分别是什么？</h2>
+          <table class="note-table">
+            <tr><th>术语</th><th>通俗理解</th><th>适合场景</th></tr>
+            <tr><td>RAG</td><td>让 AI 先查你的资料库，再根据资料回答。</td><td>企业知识库、客服问答、课程资料库。</td></tr>
+            <tr><td>Agent</td><td>能拆解任务、调用工具、连续执行的 AI 助手。</td><td>自动整理资料、生成表格、跟进项目。</td></tr>
+            <tr><td>Fine-tuning</td><td>用特定数据训练模型，让它更像某个行业或品牌。</td><td>品牌客服、行业助手、固定风格写作。</td></tr>
+          </table>
+          <div class="note-callout">学习顺序建议：先会写 Prompt，再理解上下文和幻觉，然后学 RAG 和 Agent。不要一上来就追复杂技术。</div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 WANYOU. Initiated by Tian Haoran.</span>
+      <a href="forum.html">返回社区</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

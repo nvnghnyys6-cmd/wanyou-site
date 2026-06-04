@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>万有 Logo 预览</title>
+    <style>
+      :root {
+        --black: #050505;
+        --ink: #111315;
+        --muted: #6e7378;
+        --line: #e7e7e4;
+        --paper: #f6f5f1;
+        --white: #ffffff;
+        --blue: #7fb7d8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+        letter-spacing: 0;
+      }
+
+      main {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 64px 24px 80px;
+      }
+
+      header {
+        display: grid;
+        gap: 16px;
+        margin-bottom: 48px;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .kicker {
+        color: var(--blue);
+        font-size: 12px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(52px, 8vw, 120px);
+        line-height: 0.95;
+      }
+
+      h2 {
+        margin: 0 0 18px;
+        font-size: 22px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .panel {
+        border: 1px solid var(--line);
+        background: var(--white);
+        padding: 22px;
+      }
+
+      .panel.dark {
+        color: var(--white);
+        background: var(--black);
+        border-color: rgba(255, 255, 255, 0.12);
+      }
+
+      .logo-square {
+        width: min(100%, 420px);
+        aspect-ratio: 1;
+        margin: 0 auto 20px;
+      }
+
+      .logo-wide {
+        width: 100%;
+        margin: 10px 0 18px;
+        background: var(--paper);
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .notes {
+        display: grid;
+        gap: 12px;
+        margin-top: 18px;
+      }
+
+      .usage {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1px;
+        margin-top: 32px;
+        border: 1px solid var(--line);
+        background: var(--line);
+      }
+
+      .usage div {
+        min-height: 140px;
+        display: grid;
+        align-content: center;
+        gap: 8px;
+        padding: 18px;
+        background: var(--white);
+      }
+
+      .usage strong {
+        font-size: 15px;
+      }
+
+      .usage span {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.55;
+      }
+
+      @media (max-width: 820px) {
+        .grid,
+        .usage {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="kicker">WANYOU Logo System</p>
+        <h1>万有</h1>
+        <p>一个开放场域的标记：中心保持开放，四个节点分别对应社区、活动、咨询、资本。两条轨道代表线上与线下、能力与资源的流动。</p>
+      </header>
+
+      <section class="grid" aria-label="Logo variants">
+        <div class="panel dark">
+          <h2>头像主标</h2>
+          <div class="logo-square">
+            <img src="wanyou-logo-mark.svg" alt="万有深色头像标志" />
+          </div>
+          <p>用于网站 favicon、社交头像、活动资料页和深色背景。</p>
+        </div>
+
+        <div class="panel">
+          <h2>浅底版本</h2>
+          <div class="logo-square">
+            <img src="wanyou-logo-mark-light.svg" alt="万有浅色头像标志" />
+          </div>
+          <p>用于白底名片、文档、PPT、合作方页面和浅色背景。</p>
+        </div>
+      </section>
+
+      <section class="panel" style="margin-top: 18px">
+        <h2>横版组合</h2>
+        <div class="logo-wide">
+          <img src="wanyou-logo-lockup.svg" alt="万有横版 Logo 组合" />
+        </div>
+        <p>用于官网页眉、活动海报、商务文件和对外合作材料。</p>
+      </section>
+
+      <section class="usage" aria-label="Logo logic">
+        <div>
+          <strong>开放中心</strong>
+          <span>不以某个人为中心，保留共创与生成空间。</span>
+        </div>
+        <div>
+          <strong>四个节点</strong>
+          <span>社区、活动、咨询、资本四个清晰入口。</span>
+        </div>
+        <div>
+          <strong>双向轨道</strong>
+          <span>线上分享与线下见面，能力升级与资源连接。</span>
+        </div>
+        <div>
+          <strong>冷蓝光点</strong>
+          <span>表达 AI 时代感，但保持克制和商业可信度。</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

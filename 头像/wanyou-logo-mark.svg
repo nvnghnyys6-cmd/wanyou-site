@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">WANYOU logo mark</title>
+  <desc id="desc">An abstract field mark for WANYOU, with four independent nodes connected by quiet orbital lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="110" y1="80" x2="880" y2="930" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#15181a"/>
+      <stop offset="0.45" stop-color="#050505"/>
+      <stop offset="1" stop-color="#101315"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="47%" r="54%">
+      <stop offset="0" stop-color="#7fb7d8" stop-opacity="0.22"/>
+      <stop offset="0.42" stop-color="#7fb7d8" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#7fb7d8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#aura)"/>
+
+  <circle cx="512" cy="512" r="358" fill="none" stroke="#f6f5f1" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="512" cy="512" r="244" fill="none" stroke="#f6f5f1" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path
+      d="M247 512C326 309 674 309 753 512C674 715 326 715 247 512Z"
+      stroke="#f6f5f1"
+      stroke-opacity="0.86"
+      stroke-width="30"
+    />
+    <path
+      d="M512 247C715 326 715 674 512 753C309 674 309 326 512 247Z"
+      stroke="#7fb7d8"
+      stroke-opacity="0.72"
+      stroke-width="18"
+    />
+  </g>
+
+  <circle cx="512" cy="512" r="80" fill="#050505" stroke="#f6f5f1" stroke-opacity="0.9" stroke-width="22"/>
+  <circle cx="512" cy="512" r="26" fill="#7fb7d8" fill-opacity="0.88" filter="url(#softGlow)"/>
+
+  <g filter="url(#softGlow)">
+    <circle cx="247" cy="512" r="22" fill="#f6f5f1"/>
+    <circle cx="512" cy="247" r="22" fill="#f6f5f1"/>
+    <circle cx="753" cy="512" r="22" fill="#f6f5f1"/>
+    <circle cx="512" cy="753" r="22" fill="#f6f5f1"/>
+  </g>
+
+  <path
+    d="M356 356L644 644M644 356L356 644"
+    fill="none"
+    stroke="#d7dce1"
+    stroke-opacity="0.18"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>
